@@ -7,6 +7,7 @@ Inicialmente, vamos a deshabilitar HyperV, si es que tienes Hyper-V.
 
 * Vamos a Panel de Control->Programas->Activar o desactivar características de Windows. Luego, descativa Hyper-V.
 
+![image](https://github.com/user-attachments/assets/ce897701-41dc-49de-a544-74fc81298cd4)
 
 
 * Verifica que la virtualización esté habilitada en la BIOS.
